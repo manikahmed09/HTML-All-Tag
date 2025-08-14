@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            height: 100%;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        .bg-img {
+            background-image: url("/img/bg-img.jpg");
+            min-height: 400px;
+            background-repeat: no-repeat;
+            background-position: fixed;
+            position: relative;
+            background-size: cover;
+        }
+
+        .container {
+            position: fixed;
+            right: 0px;
+            left: 50px;
+            margin: 20px;
+            max-width: 450px;
+            padding: 16px;
+            background-color: white;
+        }
+
+        input[type=text],
+        input[type=password] {
+            width: 100%;
+            padding: 15px;
+            margin: 5px 0 22px 0;
+            border: none;
+            background: #f1f1f1;
+        }
+
+        input[type=text]:focus,
+        input[type=password]:focus {
+            background-color: white;
+            outline: none;
+        }
+
+        .btn {
+            background-color: #ff0000;
+            color: white;
+            border: none;
+            padding: 16px 20px;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>DESIGN HOUSE</h1>
+    <div class="bg-img">
+        <form class="container">
+            <h2>Login Here</h2>
+            <label for="email"><b>Email</b></label>
+            <input type="text" placeholder="Enter Your Email" name="email" id="email">
+
+            <label for="password"><b>Password</b></label>
+            <input type="password" placeholder="Enter Your Password" name="password" id="password">
+
+            <button type="submit" class="btn">Login</button>
+        </form>
+    </div>
+</body>
+
+</html>
